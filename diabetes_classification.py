@@ -33,9 +33,9 @@ plt.rcParams['figure.dpi'] = 100
 # ============================================================
 # Task 1 - Data Understanding
 # ============================================================
-print("=" * 60)
+print("=" * 61)
 print("TASK 1 - DATA UNDERSTANDING")
-print("=" * 60)
+print("=" * 61)
 
 # Load dataset
 df = pd.read_excel('diabetes_prediction_dataset.xlsx')
